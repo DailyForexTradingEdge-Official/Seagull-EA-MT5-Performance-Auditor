@@ -1,4 +1,4 @@
-# Seagull EA — Institutional MT5 Performance & Risk Discipline Auditor
+# # Seagull EA — MT5 Performance & Risk Auditor (Free MQL5 & Python Source Code)
 
 [![Official Website](https://img.shields.io/badge/Official_Portal-DailyForexTradingEdge.com-059669?style=for-the-badge)](https://dailyforextradingedge.com/)
 [![Primary Audit & Review Hub](https://img.shields.io/badge/Live_Audit_&_100_Charts-Seagull_EA_Review-047857?style=for-the-badge)](https://dailyforextradingedge.com/seagull-ea-review/)
